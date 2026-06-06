@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>Graficacion</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        
+        <h1>graficacion</h1>
+        <h1>jose moises</h1>
+
+        <div>
+            <button id="btnPunto">Punto</button>
+            <button id="btnLinea">Linea</button>
+            <button id="DibujarRect">Rectangulo</button>
+            <button id="DibujarCirc">Circulo</button>
+            <button id="DibujarTri">Trinagulo</button>
+            <button id="DibujarPol">Poligono</button>
+            <button id="PlanoCart">Plano Cartesiano</button>
+            <button id="btnLimpiar">Limpiar</button>
+        </div>
+
+        <div id="controles-linea">
+            <input id="inputx1" type="number" placeholder="x1">
+            <input id="inputy1" type="number" placeholder="y1">
+            <input id="inputx2" type="number" placeholder="x2">
+            <input id="inputy2" type="number" placeholder="y2">
+            <button id="lineaUsuario">Dibujar Linea</button>
+        </div>
+
+        <div>
+            <button id="dibujarEstrella">Dibujar Estrella</button>
+            <button id="girarEstrella">Girar Estrella</button>
+            <button id="girarEjeX">Rotar Eje X</button>
+            <button id="girarEjeY">Rotar Eje Y</button>
+        </div>
+
+        <div>
+            <input id="manecillas" type="number" placeholder="Cantidad de lineas">
+            <button id="reloj">Circulo con Lineas</button>
+            <button id="btnEliminarlineas">Reloj</button>
+            <button id="btnPararReloj">Parar reloj</button>
+        </div>
+        
+        <div>
+            <input id="inputHoras" type="number" placeholder="Horas" min="0" max="23">
+            <input id="inputMinutos" type="number" placeholder="Minutos" min="0" max="59">
+            <input id="inputSegundos" type="number" placeholder="Segundos" min="0" max="59">
+            <button id="btnHora">Poner Hora</button>
+        </div>
+
+        <div>
+            <h3>Pirámide Rectangular 3D</h3>
+            <button id="btnDibujarPiramide">Dibujar Pirámide</button>
+            <button id="btnToggleShadow" style="background-color: #333; color: white; padding: 8px; margin: 3px;">Toggle sombra</button>
+            <button id="btnRotarPX" style="background-color: #FF6B6B; color: white; padding: 8px; margin: 3px;">Rotar X</button>
+            <button id="btnRotarPY" style="background-color: #4ECDC4; color: black; padding: 8px; margin: 3px;">Rotar Y</button>
+            <button id="btnRotarPZ" style="background-color: #45B7D1; color: white; padding: 8px; margin: 3px;">Rotar Z</button>
+        </div>
+
+        <canvas id="miCanvas" width="500" height="500"></canvas>
+        
+        <script src="scripts/canvas.js"></script>
+        <script src="scripts/figurasbasicas.js"></script>
+        <script src="scripts/estrella.js"></script>
+        <script src="scripts/plano.js"></script>
+        <script src="scripts/reloj.js"></script>
+        <script src="scripts/eventos.js"></script>
+        <script src="scripts/rombo3d.js"></script>
+
+    </body>
+</html>
